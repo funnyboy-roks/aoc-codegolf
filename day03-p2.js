@@ -1,0 +1,1 @@
+console.log((fs.readFileSync(arguments[0],'utf8').trim(m=Math.max).split`\n`.map(l=>l[n=l.indexOf(m(...l.slice(0,-11)))]+Array.from({length:11},(_,i)=>l[n=++n+l.slice(n).indexOf(m(...l.slice(n,l.length-10+i)))])).join`+`))
