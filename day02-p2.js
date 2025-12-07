@@ -1,0 +1,1 @@
+console.log(eval(fs.readFileSync(arguments[0],'utf8').split`,`.flatMap(x=>Array.from(([l,h]=x.split`-`,{length:h-l+1}),(_,i)=>(t=(i+ +l)+'',(t.split``.slice(1).some((_,i)=>t.slice(0,i+1).repeat(t.length/(i+1))==t))*t))).join`+`))
