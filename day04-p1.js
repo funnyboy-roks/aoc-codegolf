@@ -1,0 +1,1 @@
+console.log(eval(fs.readFileSync(arguments[0],'utf8').trim().split`\n`.flatMap((l,y,s)=>l.split``.map((c,x,r)=>c>'.'&&[(q=s[y-1])?.[x-1],q?.[x],q?.[x+1],r[x-1],r[x+1],(q=s[y+1])?.[x-1],q?.[x],q?.[x+1]].filter(x=>x=='@').length<4)).join`+`))

@@ -1,0 +1,1 @@
+for(g=fs.readFileSync(arguments[s=0],'utf8').trim(x=1).split`\n`.map(g=>g.split``);x;s+=x=eval(g.flatMap((l,y,s)=>l.map((c,x,r)=>c>'.'&&[(q=s[y-1])?.[x-1],q?.[x],q?.[x+1],r[x-1],r[x+1],(q=s[y+1])?.[x-1],q?.[x],q?.[x+1]].filter(x=>x&&x!='.').length<4&&(r[x]='.',1))).join`+`));console.log(s)
